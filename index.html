@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dojonary</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Dojonary</h1>
+
+        <input type="text" placeholder="Search">
+
+        <button class="login-btn" onclick="toggleLogin(this)">Login</button>
+    </div>
+
+    
+    <div class="content">
+
+        
+        <div class="left">
+
+            <div class="card">
+                <div class="word">
+                    <h2>ninja</h2>
+                    <p class="noun"><em>noun</em></p>
+                    <p>Plural: <em>ninjas</em></p>
+
+                    <button class="like-btn" onclick="alertLike()">13 likes</button>
+                </div>
+
+                <div class="definition">
+                    A practitioner skilled in the
+                    <a href="#">Japanese</a> art of
+                    <a href="#">ninjutsu</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="word">
+                    <h2>ninja</h2>
+                    <p class="noun1"><em>noun</em></p>
+                    <p>Plural: <em>ninjas</em></p>
+
+                    <button class="like-btn" onclick="alertLike()">37 likes</button>
+                </div>
+
+                <div class="definition">
+                    A <a href="#">programmer</a> who breaks
+                    down problems with
+                    <a href="#">zen</a>-like focus
+                </div>
+            </div>
+
+        </div>
+
+        
+        <div class="right">
+            <h3>Dojonary is defined by <span class="YOU">YOU</span></h3>
+
+            <button class="add-btn" onclick="removeButton(this)">
+                Add Definition
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
